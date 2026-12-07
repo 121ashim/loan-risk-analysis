@@ -8,12 +8,17 @@ Exploratory Data Analysis on 5,000+ loan applicant records to identify key facto
 This project performs a comprehensive Exploratory Data Analysis (EDA) on a loan risk prediction dataset. The goal is to uncover patterns and relationships in applicant data that influence loan approval outcomes, providing actionable insights for lending risk assessment.
 
 
-🛠️ Tech Stack
+🛠️ Tech Stack:
 
-ToolPurposePythonCore programming languagePandasData manipulation and cleaningNumPyNumerical computationsMatplotlibData visualizationSeabornStatistical visualizations
+ToolPurpose
+PythonCore: programming language
+Pandas : Data manipulation and cleaning
+NumPyNumerical: computations
+Matplotlib : Datavisualization
+Seaborn : Statistical visualizations
 
 
-📂 Dataset
+📂 Dataset:
 
 
 Records: 5,000+ loan applicant entries
@@ -55,12 +60,12 @@ Identified strongest predictors of loan approval
 
 
 
-📊 Key Visualizations
+📊 Key Visualizations:
 
 ChartInsightIncome vs Loan Amount (Scatter)No strong linear relationship foundAge vs Income (Scatter)Income spread evenly across all age groupsLoan Approval by Education (Bar)PhD holders have highest approval rate (~25%)Average Income by Age (Line)Income remains flat across age range ($47K–$53K)Loan Approval Rate by Age (Line)No clear age-based approval trendLoan Approval Distribution (Pie)Balanced approved vs rejected splitCorrelation HeatmapCreditScore (0.46) and Income (0.19) are top predictors
 
 
-💡 Key Findings
+💡Key Findings:
 
 
 CreditScore is the strongest predictor of loan approval with a correlation of 0.46
@@ -72,7 +77,7 @@ Gender and city distribution are fairly balanced with no geographic bias
 
 
 
-📁 Repository Structure
+Repository Structure
 
 loan-risk-analysis/
 │
@@ -82,22 +87,7 @@ loan-risk-analysis/
     └── loan_risk_prediction_dataset.csv
 
 
-🚀 How to Run
 
-
-Clone the repository
-
-
-bashgit clone https://github.com/yourusername/loan-risk-analysis.git
-
-
-Install required libraries
-
-
-bashpip install pandas numpy matplotlib seaborn
-
-
-Open the notebook
 
 
 bashjupyter notebook loan_Risk.ipynb
